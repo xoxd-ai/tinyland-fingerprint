@@ -36,14 +36,14 @@
     "check:package": "publint"
   },
   "dependencies": {
-    "ua-parser-js": "^2.0.10"
+    "ua-parser-js": "^2.0.11"
   },
   "devDependencies": {
     "@types/node": "^22.19.0",
     "publint": "^0.3.25",
     "typescript": "7.0.2",
-    "vite": "8.3.3",
-    "vitest": "5.0.3"
+    "vite": "8.4.3",
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=22.17.0"
