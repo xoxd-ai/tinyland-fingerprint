@@ -36,7 +36,7 @@
     "check:package": "publint"
   },
   "dependencies": {
-    "ua-parser-js": "^2.0.10"
+    "ua-parser-js": "^2.0.11"
   },
   "devDependencies": {
     "@types/node": "^22.19.0",
